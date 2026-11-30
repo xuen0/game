@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PauseController : MonoBehaviour
 {
@@ -12,7 +13,8 @@ public class PauseController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (InputSystem.actions.FindAction("Pause").WasPerformedThisFrame())
+            SetPause(!isGamePaused);
     }
     public static void SetPause(bool pause)
     {
