@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PauseMenuController : MonoBehaviour
 {
@@ -11,16 +12,11 @@ public class PauseMenuController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
-    public void PauseClicked()
+    public void SetMenuActive(bool active)
     {
-        PauseController.SetPause(true);
-        gameObject.SetActive(true);
-    }
-    public void CloseMenu()
-    {
-        PauseController.SetPause(false);
-        gameObject.SetActive(false);
+        PauseController.SetPause(active);
+        gameObject.SetActive(active);
     }
 }

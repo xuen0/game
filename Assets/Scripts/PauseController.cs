@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PauseController : MonoBehaviour
 {
+    public GameObject pauseMenuPanel;
     public static bool isGamePaused = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -15,10 +16,9 @@ public class PauseController : MonoBehaviour
     {
         if (InputSystem.actions.FindAction("Pause").WasPerformedThisFrame())
         {
-            SetPause(!isGamePaused);
+            pauseMenuPanel.GetComponent<PauseMenuController>().SetMenuActive(!pauseMenuPanel.activeSelf);
 
         }
-        Debug.Log("game is paused: " + isGamePaused);
     }
     public static void SetPause(bool pause)
     {
