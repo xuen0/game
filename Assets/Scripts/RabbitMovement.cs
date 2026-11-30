@@ -22,7 +22,7 @@ public class RabbitMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (isWaiting) 
+        if (isWaiting || PauseController.isGamePaused) 
             return;
 
         // Move to Lantern
