@@ -14,7 +14,11 @@ public class PauseController : MonoBehaviour
     void Update()
     {
         if (InputSystem.actions.FindAction("Pause").WasPerformedThisFrame())
+        {
             SetPause(!isGamePaused);
+
+        }
+        Debug.Log("game is paused: " + isGamePaused);
     }
     public static void SetPause(bool pause)
     {
