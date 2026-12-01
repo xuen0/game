@@ -23,5 +23,6 @@ public class PauseController : MonoBehaviour
     public static void SetPause(bool pause)
     {
         isGamePaused = pause;
+        Time.timeScale = isGamePaused ? 0 : 1;
     }
 }

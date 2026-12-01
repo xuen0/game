@@ -22,11 +22,6 @@ public class RabbitMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (PauseController.isGamePaused)
-        {
-            navAgent.SetDestination(transform.position);
-            return;
-        }
         if (isWaiting) 
             return;
 
