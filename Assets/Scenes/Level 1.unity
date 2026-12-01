@@ -643,6 +643,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2675097107204538955, guid: e2926dc88bbff1f4a9232bc51b29264a, type: 3}
       insertIndex: -1
       addedObject: {fileID: 274472294}
+    - targetCorrespondingSourceObject: {fileID: 2675097107204538955, guid: e2926dc88bbff1f4a9232bc51b29264a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 274472297}
   m_SourcePrefab: {fileID: 100100000, guid: e2926dc88bbff1f4a9232bc51b29264a, type: 3}
 --- !u!1001 &247280573
 PrefabInstance:
@@ -914,6 +917,23 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &274472297
+MonoBehaviour:
+  m_ObjectHideFlags: 8
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274472287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 909d917d73a63f940ac158d02e936645, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.StarterAssets::StarterAssets.BasicRigidBodyPush
+  pushLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  canPush: 0
+  strength: 1.1
 --- !u!1 &305382767
 GameObject:
   m_ObjectHideFlags: 0
@@ -1508,13 +1528,13 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1822240203}
+      addedObject: {fileID: 881307784}
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1357805576}
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 881307784}
+      addedObject: {fileID: 1822240203}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1030805363192615104, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
@@ -1784,7 +1804,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: b5956c6ba55067a4d9641adbb1c373f7, type: 2}
+  m_NavMeshData: {fileID: 0}
   m_BuildHeightMesh: 0
 --- !u!1 &761082414
 GameObject:
@@ -2016,10 +2036,10 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1947826501}
+      addedObject: {fileID: 761082415}
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 761082415}
+      addedObject: {fileID: 1947826501}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1030805363192615104, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
@@ -3425,13 +3445,13 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 1095418}
+    - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 305382768}
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1258268116}
-    - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1095418}
     - targetCorrespondingSourceObject: {fileID: 361968748381964922, guid: 6de5d0e89a24f9744b1ca8f2f3051ac4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1935817715}
@@ -3856,6 +3876,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6013112844502110899, guid: 4f2c8f7a3ba14804b92b2d1a99256e62, type: 3}
+      propertyPath: m_NavMeshData
+      value: 
+      objectReference: {fileID: 23800000, guid: 1a5c2747d3afe0c4c9ef0a4002617610, type: 2}
     - target: {fileID: 7215685746893920970, guid: 4f2c8f7a3ba14804b92b2d1a99256e62, type: 3}
       propertyPath: m_Name
       value: floor
