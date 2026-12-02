@@ -18,7 +18,7 @@ public class UIManagerScripts : MonoBehaviour
 
     IEnumerator Wait()
     {
-        yield return new WaitForSeconds(3);
+        yield return new WaitForSeconds(6);
         SceneManager.LoadScene(levelToLoad);
     }
 
