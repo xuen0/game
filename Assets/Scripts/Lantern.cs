@@ -1,10 +1,15 @@
 using UnityEditor;
 using UnityEngine;
 
-public class Lantern : MonoBehaviour
+public class Lantern : MonoBehaviour, IInteractable
 {
     public bool isLightOn = false;
     public bool shouldRabbitMove = true;
+
+    public int lanternSequence;
+    public static int playerSequenceStatic = 0;
+    public int playerSequence = 0;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,7 +19,7 @@ public class Lantern : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+       
     }
 
 
@@ -27,12 +32,24 @@ public class Lantern : MonoBehaviour
             material.EnableKeyword("_EMISSION");
             isLightOn = true;
             if(shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
+            playerSequenceStatic++;
+            playerSequence = playerSequenceStatic;
         }
         else
         {
             material.DisableKeyword("_EMISSION");
             isLightOn = false;
         }
+    }
+
+    public bool CanInteract()
+    {
+        return !isLightOn;
+    }
+
+    public void Interact()
+    {
+        SetLight(true);
     }
 }
 
