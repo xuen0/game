@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 1535398117779075349}
   - component: {fileID: 4761337120918497493}
   - component: {fileID: 4585198754811130927}
+  - component: {fileID: 1133095997321883553}
+  - component: {fileID: -753710160693118578}
   m_Layer: 0
   m_Name: lantern
   m_TagString: Lantern
@@ -105,6 +107,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   isLightOn: 0
+  shouldRabbitMove: 1
+  lanternSequence: 0
+  playerSequence: 0
 --- !u!114 &4585198754811130927
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125,3 +130,41 @@ MonoBehaviour:
   m_IgnoreFromBuild: 1
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffffi
+--- !u!111 &1133095997321883553
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030805363192615104}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 0}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
+--- !u!95 &-753710160693118578
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1030805363192615104}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b74fa72b7afbded43b829bcc4cde81b4, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

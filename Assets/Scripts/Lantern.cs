@@ -7,8 +7,8 @@ public class Lantern : MonoBehaviour, IInteractable
     public bool shouldRabbitMove = true;
 
     public int lanternSequence;
-    public static int playerSequenceStatic = 1;
-    private int playerSequence = 0;
+    public static int playerSequenceStatic = 0;
+    public int playerSequence = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -32,8 +32,8 @@ public class Lantern : MonoBehaviour, IInteractable
             material.EnableKeyword("_EMISSION");
             isLightOn = true;
             if(shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
-            playerSequence = playerSequenceStatic;
             playerSequenceStatic++;
+            playerSequence = playerSequenceStatic;
         }
         else
         {
