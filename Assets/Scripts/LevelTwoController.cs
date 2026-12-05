@@ -45,6 +45,9 @@ public class LevelTwoController : MonoBehaviour
         Debug.Log("Puzzle Solved! All 5 lanterns are lit.");
         playCompleteSound();   //Sound
 
+        GameObject doorOpen = GameObject.Find("MainDoorOpen");
+        doorOpen.GetComponent<Animator>().SetBool("Complete", true);
+
         //Particle Rianbow
         GameObject[] particleObjects = GameObject.FindGameObjectsWithTag(particleTag);
         foreach (GameObject obj in particleObjects)
