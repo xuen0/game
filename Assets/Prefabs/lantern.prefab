@@ -104,7 +104,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6fd26877d20e3a49a29b41a2c670250, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  lightOn: {fileID: 0}
+  promptUI: {fileID: 0}
   isLightOn: 0
+  shouldRabbitMove: 1
+  lanternSequence: 0
+  playerSequence: 0
 --- !u!114 &4585198754811130927
 MonoBehaviour:
   m_ObjectHideFlags: 0

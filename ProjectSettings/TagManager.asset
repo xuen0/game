@@ -6,11 +6,13 @@ TagManager:
   tags:
   - Lantern
   - Rabbit
+  - CinemachineTarget
+  - Level2Light
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Lanternn
   - Water
   - UI
   - 
