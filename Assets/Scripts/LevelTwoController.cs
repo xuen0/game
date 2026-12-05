@@ -48,6 +48,12 @@ public class LevelTwoController : MonoBehaviour
         GameObject doorOpen = GameObject.Find("MainDoorOpen");
         doorOpen.GetComponent<Animator>().SetBool("Complete", true);
 
+        GameObject rabbitMove = GameObject.Find("RabbitPrefab");
+        rabbitMove.GetComponent<Animator>().SetBool("Complete", true);
+
+        GameObject rabbitMovement = GameObject.Find("RabbitMover");
+        rabbitMovement.GetComponent<Animator>().SetBool("Complete", true);
+
         //Particle Rianbow
         GameObject[] particleObjects = GameObject.FindGameObjectsWithTag(particleTag);
         foreach (GameObject obj in particleObjects)
