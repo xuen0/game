@@ -1,6 +1,8 @@
 using UnityEditor;
 using UnityEngine;
+[RequireComponent(typeof(Animator))]
 
+[RequireComponent(typeof(MeshRenderer))]
 public class Lantern : MonoBehaviour, IInteractable
 {
     public bool isLightOn = false;
@@ -10,9 +12,12 @@ public class Lantern : MonoBehaviour, IInteractable
     public static int playerSequenceStatic = 0;
     public int playerSequence = 0;
 
+    private Material material;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        material = GetComponent<MeshRenderer>().material;
         SetLight(isLightOn);
     }
 
@@ -26,19 +31,15 @@ public class Lantern : MonoBehaviour, IInteractable
     // Pass in true to turn on light, pass in false to turn off light
     public void SetLight(bool on)
     {
-        Material material = GetComponent<MeshRenderer>().material;
+        material.DisableKeyword("_EMISSION");
+        GetComponent<Animator>().SetBool("LightUp", on);
+        material.EnableKeyword("_EMISSION");
+        isLightOn = on;
         if (on)
         {
-            material.EnableKeyword("_EMISSION");
-            isLightOn = true;
             if(shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
             playerSequenceStatic++;
             playerSequence = playerSequenceStatic;
-        }
-        else
-        {
-            material.DisableKeyword("_EMISSION");
-            isLightOn = false;
         }
     }
 
