@@ -30,10 +30,13 @@ public class PauseMenuController : MonoBehaviour
     }
     public void ReturnToMainMenu()
     {
+        currentMenu = null;
+        PauseController.SetPause(false);
         SceneManager.LoadScene("Main Menu");
     }
     public void Quit()
     {
+        PauseController.SetPause(false);
         Application.Quit();
     }
 }
