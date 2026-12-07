@@ -2445,13 +2445,25 @@ PrefabInstance:
       value: MainMenuButton
       objectReference: {fileID: 0}
     - target: {fileID: 4087845452318586427, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4087845452318586427, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4767700308180228048}
     - target: {fileID: 4087845452318586427, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ReturnToMainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 4087845452318586427, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 6180746884453635119}
+      objectReference: {fileID: 0}
+    - target: {fileID: 4087845452318586427, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 7952810177947590387, guid: 346e66c12ca52c642aace9207dfe3220, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

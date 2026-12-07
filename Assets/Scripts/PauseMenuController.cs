@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PauseMenuController : MonoBehaviour
 {
@@ -26,5 +27,13 @@ public class PauseMenuController : MonoBehaviour
         currentMenu.SetActive(false);
         currentMenu = menu;
         currentMenu.SetActive(true);
+    }
+    public void ReturnToMainMenu()
+    {
+        SceneManager.LoadScene("Main Menu");
+    }
+    public void Quit()
+    {
+        Application.Quit();
     }
 }
