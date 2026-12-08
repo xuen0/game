@@ -48,7 +48,7 @@ public class LevelController : MonoBehaviour
                     Debug.Log("PASSSSSSS");
                     pass = true;
                     if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(door);
-                    if(GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().isWaiting == true) 
+                    if(GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().isWaiting == false)
                         GameObject.Find("DoorControl").GetComponent<Animator>().SetBool("DoorOpen",true);
                 }
             }
