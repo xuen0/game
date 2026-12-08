@@ -8,6 +8,8 @@ public class LevelController : MonoBehaviour
     private GameObject[] lanterns;
     private bool pass;
     //GameObject lantern;
+    public bool shouldRabbitMove = true;
+
 
     void Awake()
     {
@@ -42,12 +44,16 @@ public class LevelController : MonoBehaviour
                 }
                 else
                 {
+                    GameObject door = GameObject.FindWithTag("Door");
                     Debug.Log("PASSSSSSS");
                     pass = true;
+                    if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(door);
+                    if(GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().isWaiting == false)
+                        GameObject.Find("DoorControl").GetComponent<Animator>().SetBool("DoorOpen",true);
                 }
             }
             Lantern.playerSequenceStatic = 0;
-            if(pass = true)
+            if(pass == false)
             {
                 foreach (GameObject lantern in lanterns)
                 {

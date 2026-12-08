@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,7 +11,7 @@ public class RabbitMovement : MonoBehaviour
     public float waitTime = 2f;
 
     private Queue<Transform> objectsToMoveTowards = new Queue<Transform>();
-    private bool isWaiting;
+    public bool isWaiting;
     private NavMeshAgent navAgent;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
