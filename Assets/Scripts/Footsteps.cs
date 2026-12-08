@@ -37,7 +37,6 @@ public class Footsteps : MonoBehaviour
             if (FootstepAudioClips.Length > 0)
             {
                 
-                Debug.Log("play footstep");
                 var index = Random.Range(0, FootstepAudioClips.Length);
                 audioSource.clip = FootstepAudioClips[index];
                 audioSource.Play(); 
