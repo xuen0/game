@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Lantern
   - Rabbit
+  - CinemachineTarget
+  - playerPerspective
   layers:
   - Default
   - TransparentFX

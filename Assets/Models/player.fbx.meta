@@ -176,7 +176,21 @@ ModelImporter:
       mirror: 0
       bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
       curves: []
-      events: []
+      events:
+      - time: 0.123985395
+        functionName: OnFootstep
+        data: leftFootDown
+        objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
+        floatParameter: 0
+        intParameter: 0
+        messageOptions: 0
+      - time: 0.62612
+        functionName: OnFootstep
+        data: rightFootDown
+        objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
+        floatParameter: 0
+        intParameter: 0
+        messageOptions: 0
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
@@ -209,7 +223,14 @@ ModelImporter:
       - time: 0.123292185
         functionName: OnFootstep
         data: leftFootDown
-        objectReferenceParameter: {fileID: 11500000, guid: 26e54e5a728a9234ab24fcf1460ed8a2, type: 3}
+        objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
+        floatParameter: 0
+        intParameter: 0
+        messageOptions: 0
+      - time: 0.6249815
+        functionName: OnFootstep
+        data: rightFootDown
+        objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
         floatParameter: 0
         intParameter: 0
         messageOptions: 0
@@ -341,7 +362,7 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
-    globalScale: 0.02
+    globalScale: 2
     rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 0

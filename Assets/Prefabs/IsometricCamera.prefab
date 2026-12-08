@@ -58,7 +58,7 @@ MonoBehaviour:
     CustomLookAtTarget: 0
   Lens:
     FieldOfView: 60.000004
-    OrthographicSize: 3
+    OrthographicSize: 7.15
     NearClipPlane: 0.2
     FarClipPlane: 5000
     Dutch: 0
