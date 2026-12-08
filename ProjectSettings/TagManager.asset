@@ -8,6 +8,7 @@ TagManager:
   - Rabbit
   - CinemachineTarget
   - Level2Light
+  - Door
   layers:
   - Default
   - TransparentFX
