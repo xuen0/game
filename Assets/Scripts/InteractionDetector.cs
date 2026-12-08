@@ -1,10 +1,11 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 public class InteractionDetector : MonoBehaviour
 {
-
+    private Animator animator;
     private IInteractable interactableInRange = null;
     void OnTriggerEnter(Collider hit)
     {
@@ -24,14 +25,17 @@ public class InteractionDetector : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
+        animator = GetComponentInChildren<Animator>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (InputSystem.actions.FindAction("Interact").WasPressedThisFrame() ){
-            interactableInRange.Interact();
+        if (InputSystem.actions.FindAction("Interact").WasPressedThisFrame() )
+        {
+            animator.SetTrigger("interact");
+            interactableInRange?.Interact();
         }
     }
 }
