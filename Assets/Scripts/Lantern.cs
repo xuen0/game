@@ -3,14 +3,24 @@ using UnityEngine;
 [RequireComponent(typeof(Animator))]
 
 [RequireComponent(typeof(MeshRenderer))]
+[RequireComponent(typeof(AudioSource))]
 public class Lantern : MonoBehaviour, IInteractable
 {
+    public GameObject lightOn;
+    public GameObject promptUI;
     public bool isLightOn = false;
     public bool shouldRabbitMove = true;
 
     public int lanternSequence;
     public static int playerSequenceStatic = 0;
     public int playerSequence = 0;
+    public AudioClip FireUp;
+    void playBtnSound()
+    {
+        AudioSource audio = GetComponent<AudioSource>();
+        audio.clip = FireUp;
+        audio.Play();
+    }
 
     private Material material;
 
@@ -41,6 +51,38 @@ public class Lantern : MonoBehaviour, IInteractable
             playerSequenceStatic++;
             playerSequence = playerSequenceStatic;
         }
+        Material material = GetComponent<MeshRenderer>().material;
+
+        Animator anim = GetComponent<Animator>();
+        if (on)
+        {
+            material.EnableKeyword("_EMISSION");
+            isLightOn = true;
+
+            playBtnSound();
+
+            if (anim != null)
+            {
+                anim.SetBool("LightOn", true);
+            }
+           
+
+            if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
+            playerSequenceStatic++;
+            playerSequence = playerSequenceStatic;
+        }
+        else
+        {
+            material.DisableKeyword("_EMISSION");
+            isLightOn = false;
+
+            if (anim != null)
+            {
+                anim.SetBool("LightOn", false);
+            }
+        }
+
+
     }
 
     public bool CanInteract()
@@ -53,6 +95,13 @@ public class Lantern : MonoBehaviour, IInteractable
         SetLight(true);
     }
 }
+
+
+
+
+
+
+
 
 // Custom Editor for the Inspector for testing before player interaction implementation
 [CustomEditor(typeof(Lantern))]

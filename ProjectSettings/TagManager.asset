@@ -8,11 +8,13 @@ TagManager:
   - Rabbit
   - CinemachineTarget
   - playerPerspective
+  - Level2Light
+  - Door
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Lanternn
   - Water
   - UI
   - 

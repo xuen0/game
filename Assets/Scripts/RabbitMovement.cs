@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,13 +11,16 @@ public class RabbitMovement : MonoBehaviour
     public float waitTime = 2f;
 
     private Queue<Transform> objectsToMoveTowards = new Queue<Transform>();
-    private bool isWaiting;
+    public bool isWaiting;
     private NavMeshAgent navAgent;
+    GameObject rabbitMove;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         navAgent = GetComponent<NavMeshAgent>();
         navAgent.speed = moveSpeed;
+        rabbitMove = GameObject.Find("prefabRabbit");
     }
 
     // Update is called once per frame
@@ -38,6 +42,10 @@ public class RabbitMovement : MonoBehaviour
     {
         if (objectsToMoveTowards.Count == 0)
             return;
+
+        //The animation
+        rabbitMove.GetComponent<Animator>().SetBool("IsRunning", true);
+
         Vector3 currentObject = objectsToMoveTowards.Peek().position;
         navAgent.SetDestination(currentObject);
 
@@ -50,6 +58,9 @@ public class RabbitMovement : MonoBehaviour
         float distance = Vector3.Distance(transform.position, new Vector3(currentObject.x, transform.position.y, currentObject.z));
         if (distance < .1f)
         {
+            //The animation
+            rabbitMove.GetComponent<Animator>().SetBool("IsRunning", false);
+
             StartCoroutine(WaitAtObject());
         }
     }
