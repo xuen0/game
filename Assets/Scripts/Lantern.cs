@@ -1,6 +1,6 @@
 using UnityEditor;
 using UnityEngine;
-
+[RequireComponent(typeof(AudioSource))]
 public class Lantern : MonoBehaviour, IInteractable
 {
     public GameObject lightOn;
@@ -11,6 +11,13 @@ public class Lantern : MonoBehaviour, IInteractable
     public int lanternSequence;
     public static int playerSequenceStatic = 0;
     public int playerSequence = 0;
+    public AudioClip FireUp;
+    void playBtnSound()
+    {
+        AudioSource audio = GetComponent<AudioSource>();
+        audio.clip = FireUp;
+        audio.Play();
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -35,6 +42,8 @@ public class Lantern : MonoBehaviour, IInteractable
         {
             material.EnableKeyword("_EMISSION");
             isLightOn = true;
+
+            playBtnSound();
 
             if (anim != null)
             {
