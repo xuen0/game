@@ -11,7 +11,7 @@ public class NextLevelTriiggerScript : MonoBehaviour
 
     IEnumerator Wait()
     {
-        yield return new WaitForSeconds(6);
+        yield return new WaitForSeconds(3);
         SceneManager.LoadScene(nextSceneName);
     }
 

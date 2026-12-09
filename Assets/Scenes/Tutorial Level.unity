@@ -21330,7 +21330,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3057129490696455498, guid: c9cb492292efa4645a5c96103810970d, type: 3}
       propertyPath: nextSceneName
-      value: Level 2
+      value: Level 1
       objectReference: {fileID: 0}
     - target: {fileID: 4269365435800605888, guid: c9cb492292efa4645a5c96103810970d, type: 3}
       propertyPath: m_IsTrigger

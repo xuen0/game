@@ -24,7 +24,7 @@ public class UIManagerScripts : MonoBehaviour
 
     public void PlayBtnClicked()
     {
-        levelToLoad = "Level 1";
+        levelToLoad = "Tutorial Level";
         playBtnSound();
         StartCoroutine(Wait());
         GameObject myLoading = GameObject.Find("Loading");
