@@ -48,7 +48,7 @@
                 },
                 {
                     "name": "Zoom",
-                    "type": "Value",
+                    "type": "PassThrough",
                     "id": "f404c8f6-2ee6-47d0-867c-51543f9a836a",
                     "expectedControlType": "Axis",
                     "processors": "",
