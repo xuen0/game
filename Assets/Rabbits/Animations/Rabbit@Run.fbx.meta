@@ -226,14 +226,14 @@ ModelImporter:
       curves: []
       events:
       - time: 0.7658109
-        functionName: onFootSteps
+        functionName: OnFootstep
         data: FrontLegsDown
         objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
         floatParameter: 0
         intParameter: 0
         messageOptions: 0
       - time: 0.9987477
-        functionName: OnFootSteps
+        functionName: OnFootstep
         data: BackLegsDown
         objectReferenceParameter: {fileID: 11500000, guid: 1bfaf4b4f5019cc40aa5fb6e0dcfb3ca, type: 3}
         floatParameter: 0
