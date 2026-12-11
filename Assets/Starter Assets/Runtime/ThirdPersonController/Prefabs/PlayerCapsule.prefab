@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 7898597596389951387}
   - component: {fileID: 9001976779097098761}
   - component: {fileID: 6044566432756512348}
+  - component: {fileID: 2013975770519417779}
   m_Layer: 8
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -448,6 +449,23 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 0, z: 0}
   m_TimeToStationary: 0.5
+--- !u!114 &2013975770519417779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1925873226565265906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45525581ceedfe14e9596b0a93098ce3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  minZoom: 2
+  maxZoom: 7.15
+  speed: 0
+  smoothTime: 0.25
+  cam: {fileID: 0}
 --- !u!1 &2302279404011043413
 GameObject:
   m_ObjectHideFlags: 0
