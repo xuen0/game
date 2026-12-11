@@ -52,6 +52,12 @@ public class Lantern : MonoBehaviour, IInteractable
             if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
             playerSequenceStatic++;
             playerSequence = playerSequenceStatic;
+            GetComponentInChildren<ParticleSystem>().Play();
+        }
+        else
+        {
+            GetComponentInChildren<ParticleSystem>().Stop();
+
         }
 
 
