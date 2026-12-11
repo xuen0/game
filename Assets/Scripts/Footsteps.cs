@@ -33,6 +33,9 @@ public class Footsteps : MonoBehaviour
                 case "rightFootDown":
                     rightParticle.GetComponent<ParticleSystem>().Play();
                     break;
+                default:
+                    GetComponentInChildren<ParticleSystem>().Play();
+                    break;
             }
             if (FootstepAudioClips.Length > 0)
             {
