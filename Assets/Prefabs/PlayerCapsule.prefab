@@ -277,6 +277,158 @@ PrefabInstance:
       propertyPath: m_Name
       value: PlayerCapsule
       objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: RotationModule.enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].inSlope
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].outSlope
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2341131901829209415, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: RotationModule.enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.scalar
+      value: 3.1415927
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.minMaxState
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationX.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotationY.maxCurve.m_Curve.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].inSlope
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].outSlope
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840481684325098500, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
+      propertyPath: InitialModule.startRotation.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 29811323, guid: 2553cec8fdb3eb643bbe9f2ec880c472, type: 3}
