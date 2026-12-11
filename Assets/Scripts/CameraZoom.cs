@@ -6,10 +6,10 @@ public class CameraZoom : MonoBehaviour
 {
     private float zoom;
     private float zoomMultiplier = 4f;
-    private float minZoom = 2f;
-    private float maxZoom = 7.15f;
-    private float speed = 0f;
-    private float smoothTime = 0.25f;
+    [SerializeField] private float minZoom = 2f;
+    [SerializeField] private float maxZoom = 7.15f;
+    [SerializeField] private float speed = 0f;
+    [SerializeField] private float smoothTime = 0.25f;
 
     [SerializeField] private CinemachineCamera cam;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
