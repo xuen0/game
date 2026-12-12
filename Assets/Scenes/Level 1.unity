@@ -23905,6 +23905,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6525816503022464105, guid: c0ccb3b1aa4f57d479c4e7d47396930a, type: 3}
+      propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6572529894483317515, guid: c0ccb3b1aa4f57d479c4e7d47396930a, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
