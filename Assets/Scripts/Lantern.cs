@@ -8,6 +8,7 @@ public class Lantern : MonoBehaviour, IInteractable
 {
     public GameObject lightOn;
     public GameObject promptUI;
+    [SerializeField] private GameObject smoke;
     public bool isLightOn = false;
     public bool shouldRabbitMove = true;
 
@@ -52,11 +53,11 @@ public class Lantern : MonoBehaviour, IInteractable
             if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(gameObject);
             playerSequenceStatic++;
             playerSequence = playerSequenceStatic;
-            GetComponentInChildren<ParticleSystem>().Play();
+            smoke.GetComponent<ParticleSystem>().Play();
         }
         else
         {
-            GetComponentInChildren<ParticleSystem>().Stop();
+            smoke.GetComponent<ParticleSystem>().Stop();
 
         }
 
