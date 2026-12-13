@@ -10,7 +10,6 @@ TagManager:
   - playerPerspective
   - Level2Light
   - Door
-  - StandPoint
   layers:
   - Default
   - TransparentFX
