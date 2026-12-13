@@ -82,17 +82,17 @@ public class Lantern : MonoBehaviour, IInteractable
 
 
 
-// Custom Editor for the Inspector for testing before player interaction implementation
-[CustomEditor(typeof(Lantern))]
-public class LanternEditor : Editor
-{
-    override public void OnInspectorGUI()
-    {
-        Lantern lantern = (Lantern)target;
-        if (GUILayout.Button("On/Off"))
-        {
-            lantern.SetLight(!lantern.isLightOn);
-        }
-        DrawDefaultInspector();
-    }
-}
+//// Custom Editor for the Inspector for testing before player interaction implementation
+//[CustomEditor(typeof(Lantern))]
+//public class LanternEditor : Editor
+//{
+//    override public void OnInspectorGUI()
+//    {
+//        Lantern lantern = (Lantern)target;
+//        if (GUILayout.Button("On/Off"))
+//        {
+//            lantern.SetLight(!lantern.isLightOn);
+//        }
+//        DrawDefaultInspector();
+//    }
+//}
