@@ -66,13 +66,11 @@ public class LevelController : MonoBehaviour
                 if(lanternScript.playerSequence != lanternScript.lanternSequence)
                 {
                     pass = false;
-                    Debug.Log("LOSERRRRR");
                     Lantern.playerSequenceStatic = 0;
                     break;
                 }
                 else
                 {
-                    Debug.Log("PASSSSSSS");
                     pass = true;
                 }
             }
@@ -88,6 +86,7 @@ public class LevelController : MonoBehaviour
             }
             else
             {
+                Debug.Log("win");
                 GameObject exit = GameObject.FindWithTag("StandPoint");
                 if (shouldRabbitMove) GameObject.FindWithTag("Rabbit").GetComponent<RabbitMovement>().AddToMoveQueue(exit);
                 playCorrectSound();

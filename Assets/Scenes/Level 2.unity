@@ -39970,7 +39970,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3057129490696455498, guid: c9cb492292efa4645a5c96103810970d, type: 3}
       propertyPath: nextSceneName
-      value: FloatingIsland
+      value: Level 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

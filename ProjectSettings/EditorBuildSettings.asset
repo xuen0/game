@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Level 2.unity
     guid: 96e2b5954d91e844fbf12401d36d8be9
   - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: cec6f95ec8dcf5341a95102752d3f9d5
+  - enabled: 1
     path: Assets/Scenes/FloatingIsland.unity
     guid: 098d08bc723d7854d864afcaf7b44571
   m_configObjects:

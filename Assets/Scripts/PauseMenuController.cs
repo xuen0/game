@@ -8,7 +8,7 @@ public class PauseMenuController : MonoBehaviour
     public GameObject pausePanel;
     private AudioSource clickSound;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
         clickSound = GetComponent<AudioSource>();
     }
@@ -20,17 +20,17 @@ public class PauseMenuController : MonoBehaviour
     public void SetPauseMenuActive(bool active)
     {
         gameObject.SetActive(active);
-        clickSound.Play();
         PauseController.SetPause(active);
+        if (!active) return;
         ChangeMenu(pausePanel);
         currentMenu.SetActive(active);
     }
     public void ChangeMenu(GameObject menu)
     {
-        clickSound.Play();
         currentMenu.SetActive(false);
         currentMenu = menu;
         currentMenu.SetActive(true);
+        clickSound.Play();
     }
     public void ReturnToMainMenu()
     {
