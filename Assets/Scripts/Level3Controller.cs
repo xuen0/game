@@ -8,7 +8,7 @@ public class Level3Controller : MonoBehaviour
     [SerializeField] private GameObject movingWall;
     [SerializeField] private GameObject rabbitBlocker;
     private MovingWall movingWallScript;
-    private Lantern[] lanterns = new Lantern[4];
+    private Lantern[] lanterns = new Lantern[3];
     private bool win = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
