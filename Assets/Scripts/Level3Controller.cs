@@ -4,41 +4,44 @@ using UnityEngine;
 
 public class Level3Controller : MonoBehaviour
 {
-    [SerializeField] private GameObject lastLantern;
-    [SerializeField] private GameObject firstLantern;
+    [SerializeField] private GameObject[] lanternList;
     [SerializeField] private GameObject movingWall;
     [SerializeField] private GameObject rabbitBlocker;
-    private Lantern lastLanternScript;
-    private Lantern firstLanternScript;
     private MovingWall movingWallScript;
-    private GameObject[] lanternList;
+    private Lantern[] lanterns = new Lantern[4];
     private bool win = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         Lantern.playerSequenceStatic = 0;
-        lastLanternScript = lastLantern.GetComponent<Lantern>();
-        firstLanternScript = firstLantern.GetComponent<Lantern>();
+        for (int i = 0; i < 3; i++)
+        {
+            lanterns[i] = lanternList[i].GetComponent<Lantern>();
+        }
         movingWallScript = movingWall.GetComponent<MovingWall>();
-        lanternList = GameObject.FindGameObjectsWithTag("Lantern");
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (lastLantern.GetComponent<Lantern>().isLightOn)
+        if (lanterns[2].isLightOn)
         {
-            if(lastLanternScript.playerSequence - firstLanternScript.playerSequence == 1 && movingWallScript.wallIsDown)
+            if(lanterns[2].playerSequence - lanterns[1].playerSequence == 1 && movingWallScript.wallIsDown)
             {
                 rabbitBlocker.SetActive(true);
             }
         }
-        int i = 0;
-        foreach(GameObject lantern in lanternList)
+        if (lanterns[0].isLightOn)
         {
-            Debug.Log("Lantern" + (i+=1 )+ " is " + lantern.GetComponent<Lantern>().isLightOn);
-            if (!lantern.GetComponent<Lantern>().isLightOn) return;
+            if (lanterns[0].playerSequence - lanterns[2].playerSequence == 1)
+            {
+                rabbitBlocker.SetActive(false);
+            }
+        }
+        foreach (Lantern lantern in lanterns)
+        {
+            if (!lantern.isLightOn) return;
         }
         StartCoroutine(CheckWinCondition());
 
